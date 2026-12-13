@@ -1,44 +1,64 @@
-👋 Hello, I'm Sana Chihi!
 
-🚀 A passionate and detail-oriented Web Development Engineer, currently working on my final year project (PFE). I enjoy building modern web applications that are reliable, efficient, and user-friendly.
+<h1 align="center">Hi 👋, I'm Sana Chihi</h1>
 
-💡 My Journey
-With a strong background in full-stack development, I have worked on various projects involving frontend, backend, and databases.
-I am passionate about designing scalable applications, solving complex problems, and continuously improving performance and user experience.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Software+Engineer;Junior+QA+Engineer;Software+Testing+%26+Automation" />
+</p>
 
-🛠️ Tech Stack & Skills
+## 💫 About Me
 
-🔹 Full-Stack Development
-• Frontend: React.js, Angular, HTML5, CSS3, TypeScript, JavaScript
-• Backend: Node.js, Express, Spring Boot
+- 🎓 Software Engineering graduate
+- 🔍 Passionate about Software Quality Assurance
+- 🧪 Manual Testing & Test Automation
+- 📚 Currently preparing for ISTQB Foundation
+- 💻 Full-Stack Development background
+- 🌍 Open to junior QA opportunities
 
-🔹 DevOps & Tools
-• Docker
-• Git & GitHub
+## 🧪 QA & Testing
 
-🔹 Databases
-• MySQL, MongoDB
+![Jira](https://img.shields.io/badge/Jira-000000?style=for-the-badge&logo=jira)
+![Postman](https://img.shields.io/badge/Postman-000000?style=for-the-badge&logo=postman)
+![Playwright](https://img.shields.io/badge/Playwright-000000?style=for-the-badge&logo=playwright)
+![JUnit](https://img.shields.io/badge/JUnit-000000?style=for-the-badge&logo=junit5)
+![SonarCloud](https://img.shields.io/badge/SonarCloud-000000?style=for-the-badge&logo=sonarcloud)
 
-🔹 Additional Strengths
-• REST API development & integration
-• Authentication & Security (JWT)
-• Microservices architecture
-• Understanding of SDLC
+## 💻 Tech Stack
 
-🏆 Projects & Experience
-• Full-stack web applications (React / Angular + Node.js / Spring Boot)
-• Secure REST APIs with authentication & roles
-• Real-world applications with complex logic
-• Backend + frontend + database integration
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,python,react,angular,spring,nodejs,express,mysql,mongodb,docker,git,github,githubactions&theme=dark&perline=7"/>
+</p>
 
-🎯 Objective
-To grow as a Web Development Engineer and build high-quality, scalable, and impactful applications.
+## 📊 GitHub Statistics
 
-📬 Let's Connect!
-📧 sana.chihi@outlook.com
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sanachihi&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117"/>
+</p>
 
-🌍 LinkedIn: https://www.linkedin.com/in/sana-chihi/
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sanachihi&theme=radical&hide_border=true&background=0D1117"/>
+</p>
 
-🔗 GitHub Projects: Check them out below ⬇️
+## 📈 Contribution Graph
 
-✨ Building modern applications with performance and reliability in mind.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanachihi&bg_color=0d1117&color=a855f7&line=a855f7&point=ffffff&area=true&hide_border=true"/>
+
+## 🔥 Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanachihi&layout=compact&theme=radical&hide_border=true&bg_color=0D1117"/>
+</p>
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sana-chihi/">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:sana.chihi@outlook.com">
+    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=microsoftoutlook"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Quality is not an act, it is a habit.</i>
+</p>
