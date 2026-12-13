@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Sana Chihi</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Software+Engineer;Junior+QA+Engineer;Software+Testing+%26+Automation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Software+Engineer;Junior+QA+Engineer;Software+Testing+%26+Automation"/>
 </p>
 
 ## 💫 About Me
@@ -17,15 +17,18 @@
 ## 🧪 QA & Testing
 
 ![Jira](https://img.shields.io/badge/Jira-000000?style=for-the-badge&logo=jira)
+![Xray](https://img.shields.io/badge/Xray-000000?style=for-the-badge)
 ![Postman](https://img.shields.io/badge/Postman-000000?style=for-the-badge&logo=postman)
 ![Playwright](https://img.shields.io/badge/Playwright-000000?style=for-the-badge&logo=playwright)
 ![JUnit](https://img.shields.io/badge/JUnit-000000?style=for-the-badge&logo=junit5)
+![Mockito](https://img.shields.io/badge/Mockito-000000?style=for-the-badge)
+![JaCoCo](https://img.shields.io/badge/JaCoCo-000000?style=for-the-badge)
 ![SonarCloud](https://img.shields.io/badge/SonarCloud-000000?style=for-the-badge&logo=sonarcloud)
 
 ## 💻 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,python,react,angular,spring,nodejs,express,mysql,mongodb,docker,git,github,githubactions&theme=dark&perline=7"/>
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css,react,angular,spring,nodejs,express,fastapi,mysql,mongodb,docker,git,github,githubactions&theme=dark&perline=9"/>
 </p>
 
 ## 📊 GitHub Statistics
@@ -40,7 +43,9 @@
 
 ## 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanachihi&bg_color=0d1117&color=a855f7&line=a855f7&point=ffffff&area=true&hide_border=true"/>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanachihi&theme=github-dark&hide_border=true"/>
+</p>
 
 ## 🔥 Most Used Languages
 
@@ -59,6 +64,12 @@
   </a>
 </p>
 
+---
+
 <p align="center">
   <i>Quality is not an act, it is a habit.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,100:0D1117&height=100&section=footer"/>
 </p>
